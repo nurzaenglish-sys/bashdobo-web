@@ -1,0 +1,24 @@
+{
+  "name": "Баш-Дөбө МИ",
+  "short_name": "Баш-Дөбө МИ",
+  "description": "Баш-Дөбө айыл аймагы үчүн муниципалдык кызматтар: таштанды чыгаруу жана таза суу менен камсыздоо",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#1B7F4B",
+  "theme_color": "#1B7F4B",
+  "icons": [
+    {
+      "src": "./pwa-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./pwa-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
