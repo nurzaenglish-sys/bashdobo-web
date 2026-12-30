@@ -65,7 +65,7 @@
       #seo-intro h1{font-size:24px;margin:0}
       #seo-intro .more{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
     </style>
-  <script type="module" crossorigin src="./assets/index-Cuf0wKFZ.js"></script>
+  <script type="module" crossorigin src="./assets/index-UDbWfWuR.js"></script>
   <link rel="stylesheet" crossorigin href="./assets/index-BgukQCkG.css">
 </head>
 
@@ -92,5 +92,31 @@
         </div>
       </main>
     </div>
+    <!-- Сайтка телефон браузеринен киргендерге: Android — Google Play'ден жүктөө, iPhone — «На экран Домой» кеңеши. Колдонмонун ичинде (appassets) жана орнотулган PWA'да көрүнбөйт. -->
+    <div id="play-banner" style="display:none;position:fixed;left:8px;right:8px;top:calc(8px + env(safe-area-inset-top));z-index:2147483647;align-items:center;gap:10px;padding:10px 12px;background:#0f3d24;color:#fff;border-radius:16px;box-shadow:0 8px 24px rgba(0,0,0,.3);font:600 14px/1.3 system-ui,sans-serif">
+      <img src="./pwa-192x192.png" alt="" width="40" height="40" style="border-radius:10px;flex:none">
+      <span id="play-banner-t" style="flex:1">Колдонмону Google Play'ден жүктөңүз — тезирээк жана ыңгайлуу</span>
+      <a id="play-banner-a" href="https://play.google.com/store/apps/details?id=kg.bashdobo.mi" style="flex:none;background:#ffd34d;color:#0f3d24;text-decoration:none;font-weight:800;padding:8px 12px;border-radius:10px">Жүктөө</a>
+      <button type="button" aria-label="Жабуу" id="play-banner-x" style="flex:none;background:none;border:0;color:#fff;font-size:22px;line-height:1;padding:4px;cursor:pointer">×</button>
+    </div>
+    <script>
+      (function () {
+        try {
+          var onSite = /github\.io$/.test(location.hostname);
+          var ua = navigator.userAgent;
+          var android = /Android/i.test(ua) && !/; wv\)/.test(ua);
+          var ios = /iPhone|iPad|iPod/i.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1);
+          var installed = (window.matchMedia && matchMedia("(display-mode: standalone)").matches) || navigator.standalone === true;
+          if (!onSite || !(android || ios) || installed || sessionStorage.getItem("playBannerClosed")) return;
+          var b = document.getElementById("play-banner");
+          if (ios) {
+            document.getElementById("play-banner-t").textContent = "Колдонмону орнотуңуз: ылдыйдагы «Поделиться» ⬆️ → «На экран Домой»";
+            document.getElementById("play-banner-a").style.display = "none";
+          }
+          b.style.display = "flex";
+          document.getElementById("play-banner-x").onclick = function () { b.style.display = "none"; sessionStorage.setItem("playBannerClosed", "1"); };
+        } catch (e) {}
+      })();
+    </script>
   </body>
 </html>

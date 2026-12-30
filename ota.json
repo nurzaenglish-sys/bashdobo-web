@@ -2,8 +2,8 @@
  "format": 1,
  "minNative": 1,
  "version": "1.0.9",
- "build": 1798639938,
- "hash": "cdc600aeedfbd768316000bc9cc1820d77518f7abbfe455e5f2fd9ca622be0f8",
+ "build": 1798640338,
+ "hash": "c8fdd18e9434fb087cc3c9cf146b345ca238cb180bf6ee3dd47f5a972ab65740",
  "files": [
   {
    "path": "assets/index-BgukQCkG.css",
@@ -11,9 +11,9 @@
    "sha256": "7023b853203651d6873af3ce6a2df4b6fc664b4ca1a39009d4ea6843e5393ca4"
   },
   {
-   "path": "assets/index-Cuf0wKFZ.js",
+   "path": "assets/index-UDbWfWuR.js",
    "size": 1483708,
-   "sha256": "2cbf67c0d7abbbfdba4cc92d2818bd006f194b67177dc714927eb6efec8f1206"
+   "sha256": "969f77cdaf7ff96fe2aeac38b07a97c6831d2dae4dc47aaed2061b5c0f31c504"
   },
   {
    "path": "favicon.ico",
@@ -22,8 +22,8 @@
   },
   {
    "path": "index.html",
-   "size": 8343,
-   "sha256": "a69c46ed416c4e9e37e35720f939a2d8710eaf3bdf48b4dd2cd0e7d75ad41890"
+   "size": 10824,
+   "sha256": "266b5c08ddade128a664b766f912cb5756b50b27f5f69a499212c358c991dfca"
   },
   {
    "path": "manifest.json",
