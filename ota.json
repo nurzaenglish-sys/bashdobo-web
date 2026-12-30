@@ -2,8 +2,8 @@
  "format": 1,
  "minNative": 1,
  "version": "1.0.9",
- "build": 1798537305,
- "hash": "43902873fe8d960bf5ad68b8857972337f0445bbc2886430c6a298d054db1104",
+ "build": 1798639938,
+ "hash": "cdc600aeedfbd768316000bc9cc1820d77518f7abbfe455e5f2fd9ca622be0f8",
  "files": [
   {
    "path": "assets/index-BgukQCkG.css",
@@ -11,9 +11,9 @@
    "sha256": "7023b853203651d6873af3ce6a2df4b6fc664b4ca1a39009d4ea6843e5393ca4"
   },
   {
-   "path": "assets/index-DqohJ6Aa.js",
+   "path": "assets/index-Cuf0wKFZ.js",
    "size": 1483708,
-   "sha256": "9a34297dc8b9a6cc33dbfc9da2e4f47202fe9b5859164ee7c802332738a1de86"
+   "sha256": "2cbf67c0d7abbbfdba4cc92d2818bd006f194b67177dc714927eb6efec8f1206"
   },
   {
    "path": "favicon.ico",
@@ -22,8 +22,8 @@
   },
   {
    "path": "index.html",
-   "size": 1539,
-   "sha256": "47a6e872afc75b43d9d661ffc85c26ef278b8c1d34f04d78fbd790cbaace11e6"
+   "size": 8343,
+   "sha256": "a69c46ed416c4e9e37e35720f939a2d8710eaf3bdf48b4dd2cd0e7d75ad41890"
   },
   {
    "path": "manifest.json",
@@ -52,8 +52,13 @@
   },
   {
    "path": "robots.txt",
-   "size": 160,
-   "sha256": "a3d27b3ca5ce32341fa9f96f01169b521b1657c05d1860c45d1e53a6258e9e8b"
+   "size": 230,
+   "sha256": "f3c9c4d7740c419fd1eb55006883517d54a108902670be33d5ddd73a7231aa83"
+  },
+  {
+   "path": "sitemap.xml",
+   "size": 238,
+   "sha256": "e88cbde729c4856b97f8a811790e2fe47b51945918b97e7e4b00f436c4b420a6"
   }
  ]
 }
